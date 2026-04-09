@@ -1,0 +1,361 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding: 100px;
+    margin-top: 100px;
+}
+body{
+    width:100%;
+    height: 80px;
+    background: rgb(165, 165, 215);
+}
+.header{
+    width: 100%;
+    height: 100px;
+    background: rgb(241, 223, 223);
+    padding: 20px 5%;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0px 0px 10px rgb(239, 200, 213);
+    position: fixed;
+    top: 0;
+    left: 0;
+    background:white;
+    z-index: 100;
+}
+.header .links{
+    display:flex;
+    align-items: center;
+    justify-content: start;
+    gap:1rem;
+}
+.header .links a{
+    
+    text-decoration: none ;
+    color: rgb(69, 18, 199);
+    font-weight:550;
+    font-size: 0.6em;
+    position: relative;
+}
+.header .links a span{
+    position: absolute;
+    left: 0;
+    bottom:-8px ;
+    border-radius: 3px;
+    width: 0;
+    height: 4px;
+    background: blue;
+    transition: all ease-in 300ms;
+}
+.header .links a:hover span{
+    width: 100%;
+}
+.hero-section{
+    width:100%;
+    height:500px;
+    padding: 20px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:2em;
+}
+.hero-section .left{
+    width:50%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:start;
+    justify-content:center;
+    gap:20px;
+}
+.hero-section .right{
+    width:50%;
+    height:100%;
+    border:4px solid rgb(253, 230, 240);
+    background: url('image3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+.hero-section .left .slogan-text{
+    padding:10px 20px;
+    border: 2px solid blue;
+    border-radius: 40px;
+    background-color: rgb(85, 51, 234);
+    color:white;
+    font-weight:650;
+}
+.hero-section .left h1{
+    font-weight:850;
+    
+}
+.hero-section .left h1 span{
+    color:blue;
+    
+}
+.hero-section .left p{
+    color:#000;
+    line-height: 2;
+}
+.hero-section .left button{
+    border: 2px solid blue;
+    border-radius: 40px;
+    padding: 10px 25px;
+    background-color: blue;
+    color: white;
+    font-weight: 550;
+    font-size: 1em;
+}
+.about-container{
+    width: 100%;
+    padding: 20px 5%;
+    background-color: rgb(229, 238, 246);
+    color: rgb(12, 10, 12);
+}
+.about-container .title{
+    width: 100%;
+    height: 70px;
+    margin: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.about-container .title h2{
+    font-size: 2.5em;
+}
+.about-container .information{
+    width: 100%;
+    height: 50%;
+    margin: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+}
+.about-container .information .left {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+
+}
+.about-container .information .left p{
+    width: 100%;
+    line-height: 30px;
+    text-align: justify;
+    color: rgb(12, 21, 20);
+    line-height: 2em;
+}
+.about-container .information .right{
+    width: 50%;
+    height: 100%;
+}
+.about-container .information .right img{
+    width: 100%;
+    height: 150%;
+    border-radius: 20px;
+    object-fit: cover;
+    border: #000 4px solid;
+}
+.card-container{
+    width:100%;
+    padding: 20px 0px;
+    margin: 20px 0px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5em;
+}
+.card-container .title{
+    width:100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card-container .title h2{
+    font-size: 2.5em;
+}
+.card-container .cards{
+    width: 100%;
+    height: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2.5em 1.5em;
+}
+.card-container .cards .card{
+    width: 22%;
+    height: 350px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    cursor: pointer;
+    transition: all ease-in-out 350ms;
+}
+.card-container .cards .card:hover{
+    transform: translateY(10px);
+    box-shadow: 0px 0px 15px black;
+}
+.card-container .cards .card img{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+.card-container .cards .card p{
+    padding: 0px 3%;
+    text-align: justify;
+    font-size: 13px;
+    color: #000;
+    line-height: 1.4em;
+     
+}
+.footer-container {
+  width: 100%;
+  height: 300px;
+  background: #222;
+  padding: 25px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25em;
+}
+.footer-container .col-3 {
+  width: 35%;
+  height: 100%;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  gap: 1.5em;
+}
+.footer-container .col-3 h2 {
+  font-size: 2em;
+}
+.footer-container .col-3 p {
+  font-size: 14px;
+  line-height: 15px;
+  text-align: justify;
+  color: #ddd;
+  line-height: 1.2em;
+}
+.footer-container .col-2 {
+  width: 20%;
+  height: 100%;
+  color: #fff;
+}
+.footer-container .col-2 h3 {
+  margin-bottom: 16px;
+}
+.footer-container .col-2 ul {
+  padding-left: 20px;
+  list-style: none;
+}
+.footer-container .col-2 ul li {
+  margin-bottom: 10px;
+}
+.footer-section {
+  width: 100%;
+  height: 35px;
+  background: #222;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header i {
+  display: none;
+}
+.header .links {
+  display: flex;
+}
+@media screen and (max-width: 550px) {
+  .header i {
+    display: block;
+  }
+  .header .links {
+    display: none;
+  }
+.hero-section{
+    flex-direction: column;
+    height: 800px;
+}
+.hero-section .left{
+    width: 100%;
+}
+.hero-section .slogan-text{
+    font-size: 14px;
+}
+.hero-section .left h1{
+    font-size: 2em;
+}
+.hero-section .right{
+    width: 100%;
+}
+.about-container .title h2{
+    font-size: 2em;
+}
+.about-container .information{
+    flex-direction: column;
+    height: 1000px;
+    margin-bottom: 10px;
+}
+.about-container .information .left{
+    width: 100%;
+    height: 450px;
+    line-height: 20px;
+}
+.about-container .information .right{
+    width: 100%;
+    height: 350px;
+    margin-bottom: 130px;
+}
+.about-container .information:nth-child(3){
+    flex-direction: column-reverse;
+}
+.card-container .title h2{
+    font-size: 2em;
+}
+.card-container .cards{
+    flex-direction: column;
+}
+.card-container .cards .card{
+    width: 100%;
+}
+.card-container .cards .card img{
+    height: 230px;
+}
+.card-container .cards .card p{
+    margin-bottom: 15px;
+}
+.footer-container{
+    height: 700px;
+    flex-wrap: wrap;
+    align-items: start;
+    justify-content: start;
+}
+.footer-container .col-3{
+    width: 45%;
+    height: auto;
+}
+.footer-container .col-2{
+    width: 45%;
+    height: auto;
+}
+}
